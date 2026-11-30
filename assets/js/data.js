@@ -1483,7 +1483,15 @@ window.PORTFOLIO = {
    "links": {
     "repo": "https://github.com/Calebdami/MessengerApp_Websocket/tree/feature/contribute"
    },
-   "images": [],
+   "images": [
+    {
+     "src": "assets/img/projects/messenger/messenger.png",
+     "alt": {
+      "fr": "Capture d'ecran de l'interface Messenger avec les conversations et les fichiers",
+      "en": "Messenger interface screenshot with conversations and file sharing"
+     }
+    }
+   ],
    "glyph": "Chat"
   },
   {

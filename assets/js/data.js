@@ -685,7 +685,16 @@ window.PORTFOLIO = {
     }
    ],
    "links": {},
-   "images": []
+   "images": [
+    {
+     "src": "assets/img/projects/gestion-paie/cycle-paie.png",
+     "fit": "contain",
+     "alt": {
+      "fr": "Capture d'ecran de la cloture du cycle de paie NovaPaie",
+      "en": "NovaPaie payroll cycle closing dashboard screenshot"
+     }
+    }
+   ]
   },
   {
    "id": "gestion-formation",
@@ -820,7 +829,16 @@ window.PORTFOLIO = {
     }
    ],
    "links": {},
-   "images": []
+   "images": [
+    {
+     "src": "assets/img/projects/gestion-formation/classes-live.jpg",
+     "fit": "contain",
+     "alt": {
+      "fr": "Capture d'ecran de la classe virtuelle LMS avec chat, execution de code et statistiques",
+      "en": "LMS virtual classroom screenshot with chat, code execution and analytics"
+     }
+    }
+   ]
   },
   {
    "id": "quizland",
@@ -1557,7 +1575,16 @@ window.PORTFOLIO = {
     "training"
    ],
    "links": {},
-   "images": []
+   "images": [
+    {
+     "src": "assets/img/projects/rh-centre-appels/affectations.png",
+     "fit": "contain",
+     "alt": {
+      "fr": "Capture d'ecran de la structure des affectations par campagne",
+      "en": "Screenshot of campaign assignment structure"
+     }
+    }
+   ]
   },
   {
    "id": "ferme-avicole",
@@ -1913,7 +1940,16 @@ window.PORTFOLIO = {
    "links": {
     "repo": "https://github.com/Calebdami/Projet_Smart_Recruit_Ligue_2_Mars_2026/tree/develop"
    },
-   "images": []
+   "images": [
+    {
+     "src": "assets/img/projects/smartrecruit/smartrecruit.png",
+     "fit": "contain",
+     "alt": {
+      "fr": "Capture d'ecran de la page d'accueil SmartRecruit sur le recrutement",
+      "en": "SmartRecruit homepage screenshot about recruitment"
+     }
+    }
+   ]
   },
   {
    "id": "gestion-academique",
@@ -1977,7 +2013,16 @@ window.PORTFOLIO = {
     "work"
    ],
    "links": {},
-   "images": []
+   "images": [
+    {
+     "src": "assets/img/projects/gestion-academique/parcours-adaptatif.jpg",
+     "fit": "contain",
+     "alt": {
+      "fr": "Capture d'ecran du parcours adaptatif et des recommandations pour l'eleve",
+      "en": "Screenshot of the student's adaptive path and recommendations"
+     }
+    }
+   ]
   },
   {
    "id": "blog",

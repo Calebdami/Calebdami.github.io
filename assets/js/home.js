@@ -170,7 +170,8 @@
       <div class="contact__item"><span>LinkedIn</span><a href="${esc(P.linkedin)}" target="_blank" rel="noopener">${esc(UI.host(P.linkedin))}</a></div>
       <div class="contact__item"><span>GitHub</span><a href="${esc(P.github)}" target="_blank" rel="noopener">${esc(UI.host(P.github))}</a></div>
       ${P.codewars ? `<div class="contact__item"><span>Codewars</span><a href="${esc(P.codewars.url)}" target="_blank" rel="noopener">${esc(L(P.codewars.label))}</a></div>` : ""}`;
-    $("#contact-mail").setAttribute("href", "mailto:" + P.email);
+    const mailSubject = I18N.lang === "en" ? "Collaboration%20Opportunity" : "Opportunit%C3%A9%20de%20collaboration";
+    $("#contact-mail").setAttribute("href", "mailto:" + P.email + "?subject=" + mailSubject);
     $("#contact-wa").setAttribute("href", "https://wa.me/" + P.whatsapp);
     $("#contact-li").setAttribute("href", P.linkedin);
     $("#footer-gh").setAttribute("href", P.github);

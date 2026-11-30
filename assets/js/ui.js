@@ -159,7 +159,11 @@
   function initChrome() {
     document.documentElement.classList.remove("no-js");
     const header = document.querySelector(".site-header");
-    const onScroll = () => header && header.classList.toggle("is-scrolled", scrollY > 8);
+    const backToTop = document.getElementById("back-to-top");
+    const onScroll = () => {
+      header && header.classList.toggle("is-scrolled", scrollY > 8);
+      backToTop && backToTop.classList.toggle("is-visible", scrollY > 400);
+    };
     addEventListener("scroll", onScroll, { passive: true }); onScroll();
 
     document.querySelectorAll("[data-lang-btn]").forEach((b) => b.addEventListener("click", () => I18N.setLang(b.dataset.langBtn)));

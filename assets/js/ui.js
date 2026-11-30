@@ -50,11 +50,16 @@
   const stat = (value, label) => `<div class="stat"><span class="stat__value">${esc(value)}</span><span class="stat__label">${esc(label)}</span></div>`;
 
   /* ---------- molecules ---------- */
-  const frame = (img, address) => `
-    <figure class="frame">
+  const frame = (img, address) => {
+    const fit = img.fit === "contain";
+    const image = `<img src="${esc(img.src)}" alt="${esc(L(img.alt))}" loading="lazy" decoding="async">`;
+    const content = fit ? `<a class="image-full" href="${esc(img.src)}" target="_blank" rel="noopener">${image}</a>` : image;
+    return `
+    <figure class="frame${fit ? " frame--contain" : ""}">
       <div class="frame__bar" aria-hidden="true"><i></i><i></i><i></i><span class="frame__url">${esc(address || "")}</span></div>
-      <img src="${esc(img.src)}" alt="${esc(L(img.alt))}" loading="lazy" decoding="async">
+      ${content}
     </figure>`;
+  };
 
   const phone = (img) => `<figure class="phone"><img src="${esc(img.src)}" alt="${esc(L(img.alt))}" loading="lazy" decoding="async"></figure>`;
 
@@ -99,9 +104,11 @@
   /* featured card */
   const card = (p) => {
     const img = (p.images || []).find((i) => !i.mobile);
-    const media = img ? `<img src="${esc(img.src)}" alt="${esc(L(img.alt))}" loading="lazy" decoding="async">` : poster(p);
+    const fit = img && img.fit === "contain";
+    const image = img ? `<img src="${esc(img.src)}" alt="${esc(L(img.alt))}" loading="lazy" decoding="async">` : "";
+    const media = img ? (fit ? `<a class="image-full" href="${esc(img.src)}" target="_blank" rel="noopener">${image}</a>` : image) : poster(p);
     return `
-      <article class="card reveal" style="--pa:${esc(p.accent)}" data-tags="${esc((p.tags || []).join(" "))}">
+      <article class="card reveal${fit ? " card--contain" : ""}" style="--pa:${esc(p.accent)}" data-tags="${esc((p.tags || []).join(" "))}">
         <div class="card__media">${media}</div>
         <div class="card__body">
           <div class="card__meta">${badgeCtx(p)}${badgeStatus(p)}</div>

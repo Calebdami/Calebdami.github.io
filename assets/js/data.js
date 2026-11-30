@@ -1411,6 +1411,7 @@ window.PORTFOLIO = {
    "images": [
     {
      "src": "assets/img/projects/meded/cover.webp",
+     "fit": "contain",
      "alt": {
       "fr": "Tableau de bord étudiant MedEd : taux de réussite, réponses, grade, favoris et progression vers le grade suivant",
       "en": "MedEd student dashboard: success rate, answers, grade, favourites and progress to the next grade"
@@ -1486,6 +1487,7 @@ window.PORTFOLIO = {
    "images": [
     {
      "src": "assets/img/projects/messenger/messenger.png",
+     "fit": "contain",
      "alt": {
       "fr": "Capture d'ecran de l'interface Messenger avec les conversations et les fichiers",
       "en": "Messenger interface screenshot with conversations and file sharing"
@@ -1838,7 +1840,16 @@ window.PORTFOLIO = {
    "links": {
     "repo": "https://github.com/Brechou/vision_fc/tree/develop"
    },
-   "images": []
+   "images": [
+    {
+     "src": "assets/img/projects/vision-fc/vision-fc.png",
+     "fit": "contain",
+     "alt": {
+      "fr": "Capture d'ecran de la composition de l'equipe Vision FC",
+      "en": "Vision FC team lineup screenshot"
+     }
+    }
+   ]
   },
   {
    "id": "smartrecruit",
@@ -2094,7 +2105,15 @@ window.PORTFOLIO = {
     "personal"
    ],
    "links": {},
-   "images": [],
+   "images": [
+    {
+     "src": "assets/img/projects/azriel/azriel-studio.png",
+     "alt": {
+      "fr": "Capture d'ecran de la page d'accueil d'Azriel Studio",
+      "en": "Azriel Studio homepage screenshot"
+     }
+    }
+   ],
    "glyph": "3D"
   },
   {
@@ -2156,6 +2175,7 @@ window.PORTFOLIO = {
    "images": [
     {
      "src": "assets/img/projects/agrotrack/fermeapp.png",
+     "fit": "contain",
      "alt": {
       "fr": "Capture d'ecran du tableau de bord administrateur AgroTrack",
       "en": "AgroTrack administrator dashboard screenshot"

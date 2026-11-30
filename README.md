@@ -25,6 +25,7 @@ Tout se fait dans `assets/js/data.js`. Le fichier reste du JSON valide après `w
 - **Ajouter une capture** : déposer `assets/img/projects/<id>/nom.webp`, puis ajouter dans `images` du projet :
   `{ "src": "assets/img/projects/<id>/nom.webp", "alt": { "fr": "…", "en": "…" } }`.
   Ajouter `"mobile": true` pour une capture de téléphone : elle s'affiche dans un cadre de smartphone.
+  Ajouter `"fit": "contain"` pour afficher toute l'image sans recadrage dans la carte et la galerie ; elle devient cliquable pour l'ouvrir seule en grand dans un nouvel onglet.
 - **Mettre un lien de démo** : `"links": { "demo": "https://…", "repo": "https://github.com/…" }`, puis `"status": "live"`.
 - **Changer de catégorie** : `"tier"` vaut `flagship` (étude de cas), `featured` (carte) ou `archive` (premiers pas).
 

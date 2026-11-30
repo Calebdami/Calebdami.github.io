@@ -146,13 +146,19 @@
   function renderAbout() {
     $("#about-text").innerHTML = L(D.profile.about).map((p) => `<p>${esc(p)}</p>`).join("");
     $("#about-langs").innerHTML = D.profile.languages.map((l) => `<span class="chip">${esc(L(l))}</span>`).join("");
-    $("#timeline").innerHTML = D.timeline.map((e) => `
+    const photo = D.profile.photo;
+    const portrait = photo ? `
+      <figure class="about__portrait reveal">
+        <img src="${esc(photo)}" alt="${esc(D.profile.name)}" loading="lazy" decoding="async">
+      </figure>` : "";
+    const timelineItems = D.timeline.map((e) => `
       <div class="tl tl--${e.kind} reveal">
         <span class="tl__date">${esc(e.date)}</span>
         <span class="tl__title">${esc(L(e.title))}</span>
         ${e.org ? `<span class="tl__org">${esc(L(e.org))}</span>` : ""}
         ${L(e.text) ? `<span class="tl__text">${esc(L(e.text))}</span>` : ""}
       </div>`).join("");
+    $("#timeline").innerHTML = portrait + `<div class="timeline__items">${timelineItems}</div>`;
   }
 
   /* ---------- contact ---------- */

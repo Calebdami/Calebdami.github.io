@@ -22,6 +22,7 @@ window.PORTFOLIO = {
   "whatsapp": "2290196541463",
   "linkedin": "https://www.linkedin.com/in/calebbytes",
   "github": "https://github.com/Calebdami",
+   "photo": "assets/img/caleb.jpg",
   "cv": {
    "fr": "assets/cv/CV_Caleb_KPANOU.pdf",
    "en": "assets/cv/CV_Caleb_KPANOU_EN.pdf"
@@ -1286,10 +1287,10 @@ window.PORTFOLIO = {
    },
    "images": [
     {
-     "src": "assets/img/projects/cityplay/cover.webp",
+     "src": "assets/img/projects/cityplay/cityplay.png",
      "alt": {
-      "fr": "Porte du Non-Retour, Ouidah : un des lieux du jeu",
-      "en": "Door of No Return, Ouidah: one of the game's places"
+      "fr": "Capture d'ecran du tableau de progression Cityplay",
+      "en": "Cityplay progress dashboard screenshot"
      }
     }
    ]
@@ -1609,7 +1610,15 @@ window.PORTFOLIO = {
    "links": {
     "repo": "https://github.com/Calebdami/Ferme_animale/tree/feature/test"
    },
-   "images": [],
+   "images": [
+    {
+     "src": "assets/img/projects/ferme-avicole/ferme-avicole.png",
+     "alt": {
+      "fr": "Capture d'ecran de l'accueil du site Ferme avicole",
+      "en": "Poultry farm website homepage screenshot"
+     }
+    }
+   ],
    "glyph": "Ferme"
   },
   {
@@ -2136,7 +2145,15 @@ window.PORTFOLIO = {
     "training"
    ],
    "links": {},
-   "images": [],
+   "images": [
+    {
+     "src": "assets/img/projects/agrotrack/fermeapp.png",
+     "alt": {
+      "fr": "Capture d'ecran du tableau de bord administrateur AgroTrack",
+      "en": "AgroTrack administrator dashboard screenshot"
+     }
+    }
+   ],
    "glyph": "Agro"
   },
   {
